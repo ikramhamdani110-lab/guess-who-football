@@ -1,0 +1,7 @@
+{
+  "name": "guess-who-football",
+  "engine": "generic",
+  "launch": { "cmd": "java", "args": ["-jar", "GuessWhoFootball.jar"] },
+  "log": { "stdout": true },
+  "sourceRoots": ["src"]
+}
